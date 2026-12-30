@@ -1,5 +1,7 @@
 # Nexus
 
+[Acessar a aplicação](https://nexus-adrian-c778.vercel.app/)
+
 Amigos, conversas e espaços com canais de texto e voz, direto no navegador. Interface em preto, grafite e prata, com ícones vetoriais, perfis cromados e navegação responsiva. **Nexus continua sendo o nome provisório.**
 
 ## O que funciona
